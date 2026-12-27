@@ -1,86 +1,52 @@
-⚡ Undo-Redo System
-
-A Smart Text Editing Experience Powered by Java & Stack Data Structures
+Undo-Redo System
+A smart text editing experience powered by Java and Stack data structures
 
 💡 About the Project
-
-Ever made a change while editing and wished you could go back? That's exactly what our Undo-Redo System is designed to solve!
-
-This project is a Java-based text editor that allows users to manage their text changes easily. It uses the power of two stacks to remember previous actions, undo unwanted changes, and redo them whenever needed.
-
-The application provides a simple, interactive, menu-driven console interface for managing text operations.
+The Undo-Redo System is a Java-based text editor that demonstrates a practical application of the Stack data structure. Users can insert, delete and replace text, undo unwanted changes and redo them when needed, all through a simple menu driven console interface.
 
 ✨ Key Features
+Insert Text: Add new content to the document.
+Delete Text: Remove unwanted content.
+Replace Text: Modify existing text.
+Undo: Return to the previous document state.
+Redo: Restore an undone change.
+View Document: Display the current text at any time.
 
-- ✍️ Insert Text – Add new content to the document.
-- 🗑️ Delete Text – Remove unwanted content.
-- 🔄 Replace Text – Modify existing text.
-- ↩️ Undo Action – Return to the previous document state.
-- ↪️ Redo Action – Restore an undone change.
-- 📄 View Document – Display the current text at any time.
-
-🧠 The Logic Behind the System
-
-The main concept of this project is Stack (LIFO – Last In, First Out).
-
-We use two stacks to manage document history:
-
-- Undo Stack: Keeps track of previous document states.
-- Redo Stack: Stores states that can be restored after an Undo operation.
-
-System Workflow
-
-User Action → Save Previous State → Update Document → Undo / Redo → Display Result
+🧠 How It Works
+The project is based on the Stack principle of LIFO (Last In, First Out) and uses two stacks to manage document history.
+Undo Stack: Stores previous document states.
+Redo Stack: Stores states that can be restored after an undo.
+Workflow: User Action → Save Previous State → Update Document → Undo / Redo → Display Result
 
 🛠️ Technology Stack
-
-Technology| Purpose
-Java| Core programming language
-Stack| Managing document history
-VS Code| Development environment
-DSA| Project logic and implementation
+Java: Implements the text editor and its operations.
+Stack: Stores document history for undo and redo.
+VS Code: Used to write, run and debug the code.
+DSA: Applies the LIFO principle to editing history.
 
 📂 Project Structure
-
-- "EditorApp.java" – Main program and user interaction.
-- "EditorAction.java" – Handles editing actions.
-- "TextDocument.java" – Manages document content.
-- "UndoRedoManager.java" – Controls Undo and Redo functionality.
+EditorApp.java: Displays the menu and handles user input.
+EditorAction.java: Handles editing actions.
+TextDocument.java: Stores and manages the text content.
+UndoRedoManager.java: Manages the undo and redo stacks.
 
 ▶️ Getting Started
-
-Requirements:
-
-- Java JDK
-- Visual Studio Code
-- Java Extension Pack
-
-Run the Project:
-
-1. Download or clone this repository.
-2. Open the project folder in VS Code.
-3. Compile the Java source files.
-4. Run "EditorApp.java".
-5. Choose operations from the console menu.
+Requirements: Java JDK, Visual Studio Code and Java Extension Pack.
+First, download or clone this repository and open the project folder in VS Code. Next, open a terminal in the folder containing the Java files. Compile the code with the command javac *.java and run it with the command java EditorApp. Then choose operations from the console menu.
 
 🎯 What Makes This Project Interesting?
-
-This project turns a basic Data Structures concept into a practical application. Instead of using stacks only for theoretical operations, it demonstrates how stacks can manage editing history in a text editor.
+It turns a basic data structures concept into a practical application, showing how stacks can manage editing history in a text editor.
 
 🚀 Future Enhancements
-
-- Graphical User Interface (GUI).
-- Save and load text files.
-- Keyboard shortcuts for Undo and Redo.
-- Advanced document editing options.
+Graphical User Interface (GUI)
+Saving and loading text files
+Keyboard shortcuts for undo and redo
+Advanced document editing options
 
 📚 Learning Outcomes
-
-- Practical implementation of Stack data structures.
-- Understanding LIFO operations.
-- Managing document history.
-- Applying Java and DSA concepts to application development.
-
----
+Practical implementation of Stack data structures
+Understanding LIFO operations
+Managing document history
+Applying Java and DSA concepts to application development
 
 Built with Java | Powered by Stack | Designed for Smarter Editing
